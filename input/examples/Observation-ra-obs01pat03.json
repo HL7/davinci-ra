@@ -39,6 +39,12 @@
     ],
     "text" : "Creat SerPl-mCnc"
   },
+  "valueQuantity": {
+    "value": 1.1,
+    "unit": "mg/dL",
+    "system": "http://unitsofmeasure.org",
+    "code": "mg/dL"
+  }, 
   "subject" : {
     "reference" : "Patient/ra-patient03",
     "display" : "Nelda Nuclear"
@@ -50,11 +56,6 @@
       "display": "XYZ Laboratory"
     }
   ],
-  "valueQuantity" : {
-    "value" : 10.9,
-    "unit" : "mg/dL",
-    "system" : "http://unitsofmeasure.org"
-  },
   "referenceRange" : [
     {
       "low" : {
