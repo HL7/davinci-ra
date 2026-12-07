@@ -78,7 +78,7 @@ WARNING: MeasureReport/ra-measurereport05: MeasureReport.group[5].code.coding[0]
 WARNING: MeasureReport/ra-measurereport06: MeasureReport.group[0].code.coding[0].system: A definition for CodeSystem 'http://terminology.hl7.org/CodeSystem/cmsrxhcc' version '5' could not be found, so the code cannot be validated. No versions of this code system are known
 INFORMATION: ValueSet/sample-cmshcc: ValueSet.compose.include[0]: The concepts in the value set include have not been validated because the code system 'http://terminology.hl7.org/CodeSystem/cmshcc' is not known, and no terminology service supports it
 
-# The is from the referenced US Core profile
+# The is from the referenced US Core profile.
 INFORMATION: Observation/ra-obs21pat01: Observation.category[0]: Reference to draft CodeSystem http://terminology.hl7.org/CodeSystem/observation-category|1.0.0 from active ValueSet http://hl7.org/fhir/us/core/ValueSet/us-core-clinical-result-observation-category|7.0.0
 INFORMATION: Observation/ra-obs01pat02: Observation.category[0]: Reference to draft CodeSystem http://terminology.hl7.org/CodeSystem/observation-category|1.0.0 from active ValueSet http://hl7.org/fhir/us/core/ValueSet/us-core-clinical-result-observation-category|7.0.0
 INFORMATION: Observation/ra-obs01pat03: Observation.category[0]: Reference to draft CodeSystem http://terminology.hl7.org/CodeSystem/observation-category|1.0.0 from active ValueSet http://hl7.org/fhir/us/core/ValueSet/us-core-clinical-result-observation-category|7.0.0
@@ -93,7 +93,7 @@ Most code systems defined in HL7 IGs will need to move to THO later during the p
 # The scope of this IG is to support USCore 3.1.1, 6.1.0 and 7.0.0.
 WARNING: ImplementationGuide/hl7.fhir.us.davinci-ra: ImplementationGuide.dependsOn[1]: The ImplementationGuide uses package hl7.fhir.us.core#7.0.0 released on 2024-05-08, but the most recent appropriate version is 9.0.0. This reference is getting old and the more recent version should be considered
 
-# Pinned instances of us-core profiles to 7.0.0
+# Pinned instances of us-core profiles to 7.0.0.
 %Pinned the version of http://hl7.org/fhir/us/core/StructureDefinition/us-core-condition-encounter-diagnosis to 7.0.0% 
 %Pinned the version of http://hl7.org/fhir/us/core/StructureDefinition/us-core-encounter to 7.0.0% 
 %Pinned the version of http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization to 7.0.0% 
@@ -105,7 +105,7 @@ WARNING: ImplementationGuide/hl7.fhir.us.davinci-ra: ImplementationGuide.depends
 %Pinned the version of http://hl7.org/fhir/us/core/ValueSet/us-core-condition-code to 7.0.0% 
 %Pinned the version of http://hl7.org/fhir/us/core/StructureDefinition/us-core-practitionerrole to 7.0.0%
 
-# Pinned extension to version 5.4.0
+# Pinned extension to version 5.4.0.
 %Pinned the version of http://hl7.org/fhir/StructureDefinition/measurereport-category to 5.4.0%
 %Pinned the version of http://hl7.org/fhir/ValueSet/measurereport-category to 5.4.0% 
 %Pinned the version of http://hl7.org/fhir/StructureDefinition/codeOptions to 5.4.0% 
