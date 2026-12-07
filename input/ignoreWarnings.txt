@@ -93,7 +93,7 @@ Most code systems defined in HL7 IGs will need to move to THO later during the p
 # The scope of this IG is to support USCore 3.1.1, 6.1.0 and 7.0.0.
 WARNING: ImplementationGuide/hl7.fhir.us.davinci-ra: ImplementationGuide.dependsOn[1]: The ImplementationGuide uses package hl7.fhir.us.core#7.0.0 released on 2024-05-08, but the most recent appropriate version is 9.0.0. This reference is getting old and the more recent version should be considered
 
-# Pinned instances of us-core profiles to 7.0.0
+# Pinned instances of us-core profiles to 7.0.0.
 %Pinned the version of http://hl7.org/fhir/us/core/StructureDefinition/us-core-condition-encounter-diagnosis to 7.0.0% 
 %Pinned the version of http://hl7.org/fhir/us/core/StructureDefinition/us-core-encounter to 7.0.0% 
 %Pinned the version of http://hl7.org/fhir/us/core/StructureDefinition/us-core-organization to 7.0.0% 
